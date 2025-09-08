@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+    <title>Passworad Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="log">developed by akash kumar</div>
+        <h1>Passworad Generator</h1>
+        <div class="passbox">
+            <input type="text" disabled id="inputbox">
+            <span class="material-symbols-outlined" id="copyIcon">content_copy</span>
+
+ 
+        </div>
+        <input type="range" min="1" max="25" id="InputSlider" value="8">
+        <div class="passlen">
+            <p>Passworad Length</p>
+            <span id="SlidreValue"></span>
+        </div>
+        <div class="check">
+            <label for="lowercase">Include Lower Case Letters (a-z)</label>
+            <input type="checkbox" name="lowercase" checked  id="lowercase">
+        </div>
+        <div class="check">
+            <label for="uppercase">Include Upper Case Letters (A-Z)</label>
+            <input type="checkbox" name="Uppercase" checked id="uppercase">
+        </div>
+        <div class="check">
+            <label for="Numbers">Include Numbers (0-9)</label>
+            <input type="checkbox" name="Numbers" checked id="Numbers">
+        </div>
+        <div class="check">
+            <label for="Symbols">Include Symboles (@,$,&,*)</label>
+            <input type="checkbox" name="Symbols" checked id="Symbols">
+        </div>
+        <button type="button" id="Genbtn" class="Genbtn">Generate Passworad</button>
+    </div>
+    <script src="first.js"></script>
+</body>
+
+</html>
