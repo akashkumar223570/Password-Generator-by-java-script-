@@ -1,0 +1,144 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6ecde0bd;
+
+
+
+}
+
+.calculatro {
+    padding: 2%;
+    /* background-color: rgba(1, 37, 46, 0.488); */
+    background-color: rgb(115, 106, 106);
+    border: 1px solid rgb(119, 138, 146);
+    border-radius: 2.8%;  
+    box-shadow: 1px 2px 50px rgb(40, 221, 8);
+}
+
+input {
+    width: 100%;
+    background-color: transparent;
+    padding: 4.9%;
+    color: white;
+    border: NONE;
+    border-radius: 20px;
+    text-align: right;
+    border-right: 5px solid #5e0a0a;
+    font-size: 2.1rem;
+    box-shadow: 2px 2px 50px rgb(66, 70, 80);
+    cursor: pointer;
+}
+
+input::placeholder {
+    color: white;
+    border: none;
+    padding: 1.5%;
+    height: 80%;
+    border-radius: 12px ; 
+    background: none;
+}
+
+input:focus {
+    outline: none;
+    /* removes default outline */
+    border: none;
+    /* removes border if it shows */
+}
+
+button {
+    width: 19.2%;
+    padding: 3.5%;
+    margin: 2.4%;
+    border-radius: 50%;
+    font-size: 2rem;
+    border: none;
+    background: transparent;
+    color: black;
+    box-shadow: -2px -2px 1px rgb(251, 51, 6);
+    cursor: pointer;
+}
+ 
+
+button:hover {
+    box-shadow: 2px 2px 50px rgb(40, 13, 248);
+}
+
+.new {
+    background-color: rgb(226, 137, 21);
+    font-size: 2rem;
+    
+}
+
+.new1 {
+    background-color: rgba(11, 88, 75, 0.668);
+    font-size: 2rem;
+    width: 19.3%;
+    padding: 5%;
+    height: 90%;
+}
+
+.new2 {
+    color: rgb(229, 237, 10);
+    font-weight: 566px;
+    font-size: 2.4rem;
+     
+}
+.log {
+    font-size: 1.5rem;
+    text-transform: capitalize;
+    background: linear-gradient(90deg, #390202, #ff4b2b, #390202);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+    animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+    0% { background-position: -200px; }
+    100% { background-position: 200px; }
+}
+
+
+
+/* 📱 Mobile responsive: width ≤ 450px */
+@media (max-width: 450px) {
+    body {
+        padding: 10px;
+    }
+
+    .calculatro {
+        padding: 5%;
+        grid-template-columns: repeat(auto-fit, minmax(60px, 1fr)); /* smaller buttons */
+        gap: 8px;
+    }
+
+    input {
+        font-size: clamp(1.2rem, 5vw, 1.6rem); /* shrink input text */
+        padding: 10px;
+    }
+
+    button {
+        font-size: clamp(0.9rem, 4vw, 1.4rem); /* smaller button text */
+    }
+
+    .new2 {
+        font-size: clamp(1.2rem, 4vw, 1.6rem); /* adjust special button */
+    }
+
+    .log {
+        font-size: 1.2rem; /* shrink heading */
+    }
+}
+  

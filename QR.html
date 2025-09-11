@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code generator </title>
+    <link rel="stylesheet" href="OR.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="log">developed by akash kumar</div>
+        <label for="qrText">Enter your Text or URL:</label>
+        <input type="text" id="qrText" placeholder="Enter Text or URL" required autofocus>
+        <div id="qrcontainer">
+
+        </div>
+        <div class="btnContainer">
+            <button class="Btn" id="genBtn">Generator QR Code</button>
+        </div>
+        <div class="btnContainer"> 
+            <a href="" class="Btn" id="DownloadBtn" download="QRcode.jpg">Download QR Code </a>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.js"
+        integrity="sha512-is1ls2rgwpFZyixqKFEExPHVUUL+pPkBEPw47s/6NDQ4n1m6T/ySeDW3p54jp45z2EJ0RSOgilqee1WhtelXfA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="OR.css"></script>
+</body>
+
+</html>
